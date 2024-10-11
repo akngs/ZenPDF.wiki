@@ -1,3 +1,4 @@
 Welcome to the ZenPDF wiki!
 
-[[Privacy]]
+- [[Privacy]]
+- [[Support]]
